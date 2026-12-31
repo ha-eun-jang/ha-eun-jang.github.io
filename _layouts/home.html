@@ -1,178 +1,34 @@
 ---
 layout: default
-home: true
 ---
-
-<!-- <h3 class="posts-item-note" aria-label="Recent News">Recent News</h3>
-{%- for post in site.posts limit: site.number_of_posts -%}
-<article class="post-item">
-  <span class="post-item-date">{{ post.date | date: "%b %Y" }}</span>
-  <h4 class="post-item-title">
-    <a href="{{ post.url }}">{{ post.title | escape }}</a>
-  </h4>
+<section id="about">
+<p class="about-body">Hello!<br />I’m a first-year Ph.D. student at Underwood International College, Yonsei University, advised by <a class="text-link" href="https://jyskwon.github.io/" target="_blank" rel="noopener">Prof. Jean Y. Song</a> at the <a class="text-link" href="https://www.diag.kr/" target="_blank" rel="noopener">DIAG Lab</a>.</p>
+        <p class="about-body">My research lies at the intersection of Human-Computer Interaction and AI, with a particular interest in designing human-centered AI that supports people’s well-being through self-understanding and communication across diverse social and cultural contexts.</p>
+        <p class="about-body">The problems people carry inside are often tangled up in the society and culture around them, and can be hard even for them to put into words. I want to define those problems together with them, and draw on perspectives from culture and psychology to understand why they arise. From there, I hope to design AI that helps them live better lives in a complicated world.</p>
+        <p class="about-body">Before pursuing research, I worked as a marketer and designer, and I still enjoy the whole path from defining a problem to building a response to it. Those experiences gave me an interdisciplinary perspective on human behavior, psychology, and technology design. I’m always excited to explore new research questions, collaborate across disciplines, and connect with people who share an interest in human-centered AI.</p>
+</section>
+<section>
+<h2 class="section-label">Recent news</h2>
+<ul class="news">
+{% for item in site.data.news limit: site.number_of_posts %}<li><time>{{ item.date }}</time><span>{{ item.text }}</span></li>
+{% endfor %}</ul>
+<details><summary>Show earlier news</summary>
+<ul class="news">
+{% for item in site.data.news offset: site.number_of_posts %}<li><time>{{ item.date }}</time><span>{{ item.text }}</span></li>
+{% endfor %}</ul>
+</details>
+</section>
+<section id="publications">
+<h2 class="section-label">Publications</h2>
+<div class="filters"><button id="f-all" data-f="all" aria-pressed="true">All</button><button id="f-conf" data-f="conference" aria-pressed="false">Conference papers</button><button id="f-work" data-f="workshop" aria-pressed="false">Workshops &amp; posters</button></div>
+{% for pub in site.data.publications %}<article class="pub-item" data-kind="{{ pub.kind }}">
+<div class="pub-venue">{{ pub.venue }}</div>
+<div>
+<h3 class="pub-title">{{ pub.title }}</h3>
+<p class="pub-authors">{{ pub.authors }}</p>
+<p class="pub-note">{{ pub.note }}{% for link in pub.links %} · <a class="text-link" href="{{ link.url }}" target="_blank" rel="noopener">{{ link.name }}</a>{% endfor %}</p>
+</div>
 </article>
-{%- endfor -%} -->
-
-<!-- recent news section -->
-<h3 class="posts-item-note" aria-label="Recent News">Recent News</h3>
-
-<div id="news-list">
-  {% for post in site.posts %}
-  <article class="post-item news-item">
-    <span class="post-item-date">
-      {{ post.date | date: "%b %Y" }}
-    </span>
-    <h4 class="post-item-title">
-      <a href="{{ post.url }}">{{ post.title | escape }}</a>
-    </h4>
-  </article>
-  {% endfor %}
-</div>
-
-<button id="toggle-news" class="toggle-btn">Show More</button>
-
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-  const newsItems = document.querySelectorAll("#news-list .news-item");
-  const toggleBtn = document.getElementById("toggle-news");
-
-  const defaultVisible = 5;
-  let expanded = false;
-
-  function updateVisibility() {
-    newsItems.forEach((item, index) => {
-      if (index < defaultVisible || expanded) {
-        item.style.display = "";
-      } else {
-        item.style.display = "none";
-      }
-    });
-
-    toggleBtn.textContent = expanded ? "Show Less" : "Show More";
-  }
-
-  toggleBtn.addEventListener("click", function () {
-    expanded = !expanded;
-    updateVisibility();
-  });
-
-  updateVisibility();
-});
-</script>
-
-<h3 id="publications" class="section-title">Publications</h3>
-
-<!-- publication filter buttons -->
-<div class="pub-filter">
-  <button class="filter-btn active" data-filter="all">All</button>
-  <button class="filter-btn" data-filter="conference">Conference Papers</button>
-  <button class="filter-btn" data-filter="workshop">Workshops & Posters</button>
-</div>
-
-<div class="publications-list">
-
-  <!-- Conference -->
-  <div class="pub-item" data-category="conference">
-  <div class="pub-content">
-
-    <div class="pub-title">
-      Caught by Surprise, Caught by Culture: Bridging Facial Expression’s Recognition and Interpretation of Surprise Across Cultures
-    </div>
-
-    <div class="pub-authors">
-      <span class="author-me">Ha Eun Jang</span>, Yeonsun Yang and Jean Y. Song
-    </div>
-
-    <div class="pub-venue">
-      IUI 2026 · Full Paper
-    </div>
-
-    <div class="pub-links">
-      <a href="/assets/pdf/IUI2026_caught_by_surprise.pdf" target="_blank">PDF</a> ·
-      <a href="https://doi.org/10.1145/3742413.3789169" target="_blank">DOI</a>
-    </div>
-
-  </div>
-</div>
-
-  <div class="pub-item" data-category="conference">
-  <div class="pub-content">
-
-    <div class="pub-title">
-      Visual Mental Imagery Induced by AI-Generated Music: Effects of Source Labeling on Imagery Intensity and Content
-    </div>
-
-    <div class="pub-authors">
-      <span class="author-me">Ha Eun Jang</span>, Saebyul Park and Jean Y. Song
-    </div>
-
-    <div class="pub-venue">
-      HCI Korea 2026 · Full Paper
-    </div>
-
-    <div class="pub-links">
-      <a href="/assets/pdf/hcikorea2026_VMI.pdf" target="_blank">PDF</a> ·
-      <a href="#">DOI</a>
-    </div>
-
-  </div>
-</div>
-
-  <!-- Workshop -->
-  <div class="pub-item" data-category="workshop">
-  <div class="pub-content">
-
-    <div class="pub-title">
-      When AI Is Not Optional: Structural Constraint and Participation in Intercultural Healthcare Communication
-    </div>
-
-    <div class="pub-authors">
-      <span class="author-me">Ha Eun Jang</span>, Kyung Bae Kim, Leslie Karlotta Gawor, Jean Y. Song* and Younah Kang*
-    </div>
-
-    <div class="pub-venue">
-      CHI 2026 · Workshop
-    </div>
-
-    <div class="pub-note">
-      * Co-corresponding authors
-    </div>
-
-    <div class="pub-links">
-      <a href="/assets/pdf/CHI2026_workshop.pdf" target="_blank">PDF</a>
-    </div>
-
-  </div>
-</div>
-
-</div>
-
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-
-  const filterButtons = document.querySelectorAll(".filter-btn");
-  const publications = document.querySelectorAll(".pub-item");
-
-  filterButtons.forEach(button => {
-    button.addEventListener("click", function () {
-
-      const filter = this.getAttribute("data-filter");
-
-      filterButtons.forEach(btn => btn.classList.remove("active"));
-      this.classList.add("active");
-
-      publications.forEach(pub => {
-        if (filter === "all") {
-          pub.style.display = "grid";
-        } else if (pub.getAttribute("data-category") === filter) {
-          pub.style.display = "grid";
-        } else {
-          pub.style.display = "none";
-        }
-      });
-
-    });
-  });
-
-});
-</script>
+{% endfor %}</section>
+<section class="quiet"><h2>Ongoing research</h2><ul><li>Emotional support for eldest daughters in South Korea</li><li>Physical and mental health support for people with Parkinson’s disease</li></ul></section>
+<script src="/assets/js/home.js" defer></script>

@@ -1,0 +1,27 @@
+# kind: conference or workshop. HTML is allowed in authors.
+- kind: conference
+  venue: IUI 2026
+  title: "Caught by Surprise, Caught by Culture: Bridging Facial Expression’s Recognition and Interpretation of Surprise Across Cultures"
+  authors: "<strong>Ha Eun Jang</strong>, Yeonsun Yang and Jean Y. Song"
+  note: "Full paper"
+  links:
+    - name: PDF
+      url: /assets/pdf/IUI2026_caught_by_surprise.pdf
+    - name: DOI
+      url: https://doi.org/10.1145/3742413.3789169
+- kind: conference
+  venue: HCI Korea 2026
+  title: "Visual Mental Imagery Induced by AI-Generated Music: Effects of Source Labeling on Imagery Intensity and Content"
+  authors: "<strong>Ha Eun Jang</strong>, Saebyul Park and Jean Y. Song"
+  note: "Full paper"
+  links:
+    - name: PDF
+      url: /assets/pdf/hcikorea2026_VMI.pdf
+- kind: workshop
+  venue: CHI 2026
+  title: "When AI Is Not Optional: Structural Constraint and Participation in Intercultural Healthcare Communication"
+  authors: "<strong>Ha Eun Jang</strong>, Kyung Bae Kim, Leslie Karlotta Gawor, Jean Y. Song* and Younah Kang*"
+  note: "Workshop · * Co-corresponding authors"
+  links:
+    - name: PDF
+      url: /assets/pdf/CHI2026_workshop.pdf

@@ -1,8 +1,8 @@
 # Site settings
 title: Ha Eun Jang # site title
 description: >- # site description
-  Researcher in HCI and AI exploring affective computing, 
-  AI-mediated communication, and culturally sensitive systems.
+  Ph.D. student in HCI at Yonsei University, designing human-centered AI that
+  supports people's well-being across diverse social and cultural contexts.
 lang: en-US # default lang
 timezone: Asia/Seoul # set your timezone
 image: /assets/img/main_img.png # This image used for Open Graph more info https://ogp.me/
@@ -31,7 +31,7 @@ author:
   position: "PhD Student @ Yonsei University" # job position
 
 # URL settings
-url: "https://klise.now.sh" #
+url: "https://ha-eun-jang.github.io"
 baseurl:
 permalink: /:title/
 google_analytics: # leave it blank if not wish

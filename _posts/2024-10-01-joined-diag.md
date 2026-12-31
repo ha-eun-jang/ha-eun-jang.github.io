@@ -1,3 +1,3 @@
 ---
-title: "Joined DIAG Lab at Yonsei University 🎓"
+title: "Joined DIAG Lab at Yonsei University"
 ---

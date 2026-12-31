@@ -1,3 +1,3 @@
 ---
-title: "Our paper is accepted to HCI Korea 2026 🎉"
+title: "Our paper is accepted to HCI Korea 2026"
 ---
