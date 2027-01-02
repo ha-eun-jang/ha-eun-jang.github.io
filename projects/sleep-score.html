@@ -12,13 +12,13 @@ main_class: medi
 <div><dt>Semester</dt><dd>Fall 2026</dd></div>
 <div><dt>My role</dt><dd>Team leadership, background research on algorithmic trust, prototype review, and user evaluation</dd></div>
 <div><dt>Prototype</dt><dd>High-fidelity Figma prototype</dd></div>
-<div class="research-methods"><dt>Research Methods</dt><dd>Literature-informed design, comparative usability testing, quantitative rating analysis, and interviews</dd></div></dl>
+<div class="research-methods"><dt>Research Methods</dt><dd>Literature review, data-grounded prototyping, within-subject usability testing, descriptive statistics, and inductive thematic analysis</dd></div></dl>
 <section class="row"><h2>Project scope</h2>
 <div><p>This project explored how algorithmic transparency, fairness, and accountability could be translated into interaction design. We developed a high-fidelity prototype and conducted a comparative user evaluation to examine how these design principles shaped users’ understanding of and responses to algorithmic feedback.</p></div></section>
 <section class="row"><h2>Background and gap</h2>
 <div><p>Sleep trackers turn a whole night into a single score but rarely explain how they got there. Earlier studies found that even experienced, tech-savvy users struggle to act on it. Some people stop using the app, while others trust the number over how they actually feel.</p></div></section>
 <section class="row"><h2>Our approach</h2>
-<div><p>Our goal was a score that people can question, not just accept. We took three principles from research on trust in algorithms, transparency, fairness, and accountability, and turned each into a feature. The prototype follows the layout of the Oura app, with example scores calculated from real sensor data.</p></div></section>
+<div><p>Drawing on Shin et al.’s (2020) Algorithm Acceptance Model, we translated transparency, fairness, and accountability into concrete interface features. We constructed realistic scoring scenarios using physiological data from the MMASH dataset rather than implementing a live scoring algorithm.</p></div></section>
 <section><h2>Final design</h2>
 <figure><img src="/assets/img/projects/sleep-drivers.jpg" alt="How the score is built, the main score page, and the ranked sleep contributors" width="1680" height="1120" loading="lazy"><figcaption><span>Transparency</span><h3>What moved your score</h3>
 <p>Shows the top three factors behind the score and how many points each one added or took away. Tapping a factor opens a plain explanation.</p></figcaption></figure>
@@ -27,12 +27,12 @@ main_class: medi
 <figure><img src="/assets/img/projects/sleep-flag.jpg" alt="Ways to question the score and two examples of the flag form" width="1680" height="1120" loading="lazy"><figcaption><span>Accountability</span><h3>A way to disagree</h3>
 <p>When the score does not match how they feel, users can flag it and say why. They also decide whether that night counts toward their usual range.</p></figcaption></figure></section>
 <section class="row"><h2>Evaluation</h2>
-<div><p>Six participants tried both a conventional version and our redesign while thinking aloud, then rated each one and joined an interview. Average ratings rose on every measure, most of all for accountability. Four of the six moved from simply accepting the score to questioning it. With a sample this small, the numbers show a direction, not statistical significance.</p>
+<div><p>Six participants experienced both the conventional and redesigned interfaces in a within-subject study involving think-aloud tasks, surveys, and interviews. Average ratings increased across all four constructs, particularly accountability. Four of six participants shifted toward more active questioning of the score. These findings represent preliminary trends rather than statistically established effects.</p>
 <dl class="nums"><div><dt>2.2 → 3.5</dt><dd>Accountability, out of 5</dd></div>
 <div><dt>3.4 → 4.0</dt><dd>Transparency, out of 5</dd></div>
 <div><dt>3.3 → 3.5</dt><dd>Fairness, out of 5</dd></div></dl><blockquote>“In the first version, I would simply accept the score.”<cite>Participant, comparing the two versions</cite></blockquote></div></section>
 <section class="row"><h2>Design implications</h2>
-<div><p>Our findings suggest that designing for trust should not simply aim to increase users’ confidence in algorithmic decisions. Instead, systems should support appropriate trust by enabling users to understand, critically assess, and question algorithmic feedback.</p>
+<div><p>Our findings suggest that explanations support appropriate trust only when users genuinely understand them. Otherwise, confidence labels and other explanatory features may become new heuristics for passive acceptance rather than encouraging informed engagement.</p>
 <p>Based on our evaluation, we identified three design opportunities:</p>
 <ul><li><strong>Make explanations accessible:</strong> use familiar language to help users understand algorithmic reasoning without requiring technical knowledge.</li>
 <li><strong>Support meaningful contestability:</strong> allow users to question algorithmic decisions and clearly communicate what happens after they provide feedback.</li>
