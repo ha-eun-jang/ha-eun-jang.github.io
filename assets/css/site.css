@@ -434,6 +434,7 @@ summary { cursor: pointer; font-size: 13.5px; color: var(--accent); padding: 10p
 .medi h2 { font-size: 20px; font-weight: 600; letter-spacing: -.01em; line-height: 1.3; }
 .medi .facts { grid-template-columns: 1fr 1fr 3fr 1.6fr; gap: 20px 28px; margin: 28px 0 0; padding: 20px 0; } .medi .facts dd { font-size: 15px; }
 .medi .facts.few { grid-template-columns: 1.5fr .8fr 2.1fr 1.5fr; }
+.medi .facts .research-methods { grid-column: 1 / -1; }
 .medi section { padding-top: 52px; } .medi .row { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 12px 40px; }
 .medi .row p, .medi li { color: #4F4F49; max-width: 660px; } .medi ul { margin: 14px 0 0 18px; } .medi li + li { margin-top: 8px; } .medi li strong { color: var(--ink); font-weight: 600; }
 .nums { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin: 24px 0; max-width: 660px; } .nums dt { font-size: 34px; white-space: nowrap; font-weight: 700; letter-spacing: -.02em; line-height: 1.1; color: var(--accent); } .nums dd { font-size: 14px; line-height: 1.45; color: var(--muted); margin-top: 6px; }
